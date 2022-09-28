@@ -7,3 +7,17 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 **Squad B**: Tijdens mijn standup met squad b waren er niet veel complicaties. Squad B vond de opdracht ook vaag uitgelegd vanuit de opdrachtgever, maar was wel tot hetzelfde idee gekomen als squad c. De studenten van squad b hadden wel een referentiepagina gevonden waarop precies de content stond die de opdrachtgever wou gaan gebruiken en één individu in squad b wilde dit ook gaan gebruiken als zijnde referentie voor het eindproduct. Ik heb gezegd dat ze hier best inspiratie van mag nemen, maar dat het niet de bedoeling is dat ze letterlijk de website overneemt, tenzij ze het goed onderbouwd natuurlijk.
 
 **Squad C**: Tijdens mijn standup met squad c waren er geen complicaties, behalve dat de squad de debriefing direct naar de opdrachtgever had gestuurd i.p.v Amy (de contactpersoon). Dit had de squad zelf al opgelost en ze waren bezig met het schetsen van hun ideeën voor de opdrachtgever. Verder had squad c niet veel te vertellen, alles ging voor de rest goed.
+
+## Vrijdag Wrapup - 30 september 2022
+
+## Maandag Standup - 3 oktober 2022
+
+## Woensdag Standup - 5 oktober 2022
+
+## Vrijdag Wrapup - 7 oktober 2022
+
+## Maandag Standup- 10 oktober 2022
+
+## Woensdag Standup - 12 oktober 2022
+
+## Vrijdag Wrapup- 14 oktober 2022
