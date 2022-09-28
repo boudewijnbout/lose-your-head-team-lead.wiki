@@ -2,3 +2,6 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 ## Woensdag Standup - 28 september 2022
 
+**Squad A**: Tijdens mijn standup met squad a kwam ik er al snel achter dat de opdracht totaal niet duidelijk was geworden aan de hand van de presentatie van de opdrachtgever, maar dit zag ik niet direct als een probleem. Ik gaf aan dat de opdrachtgever vanzelf aan de hand van de debriefing zou gaan aangeven via feedback dat dit misschien niet de applicatie zou gaan worden die de studenten van squad a voor ogen hadden. Ik heb de studenten wel geattendeerd op het feit dat de andere twee squads iets compleets anders gingen doen en dat ze dit even moesten informeren bij de andere squads voordat ze verder gingen aan hun eigen uitwerking.
+
+**Squad B**: Tijdens mijn standup met squad b waren er niet veel complicaties. Squad B vond de opdracht ook vaag uitgelegd vanuit de opdrachtgever, maar was wel tot hetzelfde idee gekomen als squad c. De studenten van squad b hadden wel een referentiepagina gevonden waarop precies de content stond die de opdrachtgever wou gaan gebruiken en één individu in squad b wilde dit ook gaan gebruiken als zijnde referentie voor het eindproduct. Ik heb gezegd dat ze hier best inspiratie van mag nemen, maar dat het niet de bedoeling is dat ze letterlijk de website overneemt, tenzij ze het goed onderbouwd natuurlijk.
