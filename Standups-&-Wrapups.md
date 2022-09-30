@@ -10,6 +10,12 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 ## Vrijdag Wrapup - 30 september 2022
 
+**Squad A**: Tijdens de wrapup deze vrijdag met squad a heb ik gekeken wat zij de afgelopen week gemaakt hadden. Ik vroeg nog specifiek of zij hier feedback op wilde, maar dit vond squad a niet nodig. De schetsen en gebouwde websites die ik van squad a heb gezien zagen er wel goed uit.
+
+**Squad B**: Tijdens de wrapup met squad b heb ik wederom gekeken naar wat zij de afgelopen week gemaakt hadden. Ik heb hier wel bij sommige studenten mondeling feedback gegeven, maar ik heb niet echt naar de code gekeken en hier was ook niet echt animo voor vanuit de studenten van squad b.
+
+**Squad C**: Tijdens de wrapup met squad c heb ik net zoals bij de andere squads gekeken naar wat zij de afgelopen week gedaan hadden. Het maakte mij blij om te horen en te zien dat de studenten van squad c elkaars code hadden bekeken en issues hadden ingeschoten. Ik vroeg nog of de studenten van mij nog feedback wilde hebben, maar daar werd net zoals bij squad a en b helaas niet opgepakt.
+
 ## Maandag Standup - 3 oktober 2022
 
 ## Woensdag Standup - 5 oktober 2022
