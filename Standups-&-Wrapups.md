@@ -12,9 +12,11 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 **Squad A**: Tijdens de wrapup deze vrijdag met squad a heb ik gekeken wat zij de afgelopen week gemaakt hadden. Ik vroeg nog specifiek of zij hier feedback op wilde, maar dit vond squad a niet nodig. De schetsen en gebouwde websites die ik van squad a heb gezien zagen er wel goed uit.
 
-**Squad B**: Tijdens de wrapup met squad b heb ik wederom gekeken naar wat zij de afgelopen week gemaakt hadden. Ik heb hier wel bij sommige studenten mondeling feedback gegeven, maar ik heb niet echt naar de code gekeken en hier was ook niet echt animo voor vanuit de studenten van squad b.
+**Squad B**: Tijdens de wrapup met squad b heb ik wederom gekeken naar wat zij de afgelopen week gemaakt hadden. Ik heb hier wel bij sommige studenten mondeling feedback gegeven, maar ik heb niet echt naar de code gekeken en hier was ook niet echt animo voor vanuit de studenten van squad b. De websites en schetsen die ik van squad b heb gezien zagen er goed uit en ik heb het ook gehad over de ideeën die sommige studenten nog hadden en hierin meegedacht en geprobeerd om oplossingen te bedenken en uit te leggen, zodat de student deze ook begreep.
 
-**Squad C**: Tijdens de wrapup met squad c heb ik net zoals bij de andere squads gekeken naar wat zij de afgelopen week gedaan hadden. Het maakte mij blij om te horen en te zien dat de studenten van squad c elkaars code hadden bekeken en issues hadden ingeschoten. Ik vroeg nog of de studenten van mij nog feedback wilde hebben, maar daar werd net zoals bij squad a en b helaas niet opgepakt.
+**Squad C**: Tijdens de wrapup met squad c heb ik net zoals bij de andere squads gekeken naar wat zij de afgelopen week gedaan hadden. Het maakte mij blij om te horen en te zien dat de studenten van squad c elkaars code hadden bekeken en issues hadden ingeschoten. Ik vroeg nog of de studenten van mij nog feedback wilde hebben, maar daar werd net zoals bij squad a en b helaas niet opgepakt. In squad c zagen de schetsen en websites die ik heb gezien er ook goed uit, er waren originele ideeën bedacht en de uitvoering was ook goed. Het is wel interessant om te zien dat één student nog aan het ontwerpen was en nog niets in code had gedaan.
+
+Daarnaast hebben maar twee studenten de opdracht van de vervoerregio geforked en hebben die beide geen issues aanstaan.
 
 ## Maandag Standup - 3 oktober 2022
 
