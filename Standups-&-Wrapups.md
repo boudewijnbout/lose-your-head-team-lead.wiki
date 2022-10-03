@@ -84,11 +84,12 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 <details>
  <summary>
-  
-  <br>
+  Squad B
+ </summary>
+
+ <br>
 
   **Squad B**: In squad b was ook iedereen bezig met dezelfde css grid opdracht. Ook in deze squad waren de studenten nog bezig in de bouwfase bij de opdracht van de opdrachtgever, zonder echte moeilijkheden.
- </summary>
 </details>
 
 <details>
