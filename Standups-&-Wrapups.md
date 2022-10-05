@@ -104,6 +104,38 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 ## Woensdag Standup - 5 oktober 2022
 
+<details>
+ <summary>
+  Squad A
+ </summary>
+
+ <br>
+
+ **Squad A:** Bij deze standup was squad a bezig met de opdracht van de opdrachtgever en de opdracht om te oefenen met de CSS grid. Er waren geen zaken waar de studenten niet zelf uit konden komen. De studenten van squad a zijn lekker bezig. 
+
+</details>
+
+<details>
+ <summary>
+  Squad B
+ </summary>
+
+ <br>
+
+ **Squad B:** Bij deze standup was squad b bezig met de opdracht van de opdrachtgever en ook de opdracht van de css grid. Er waren hier ook geen directe problemen en/of moeilijkheden.
+</details>
+
+<details>
+ <summary>
+  Squad C
+ </summary>
+
+ <br>
+
+ **Squad C:** Tijdens deze standup was squad c bezig met de opdracht van de opdrachtgever. Zij hadden hierbij geen hulp nodig. Ik heb alleen feedback gegeven dat bij één student de gebruikte font-size te klein was, dit heeft hij opgeschreven en zal hij gaan veranderen.
+
+</details>
+
 ## Vrijdag Wrapup - 7 oktober 2022
 
 ## Maandag Standup- 10 oktober 2022
