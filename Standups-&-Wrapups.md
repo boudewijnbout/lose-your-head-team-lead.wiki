@@ -138,6 +138,36 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 ## Vrijdag Wrapup - 7 oktober 2022
 
+<details>
+ <summary>
+  Squad A
+ </summary>
+
+ <br>
+ 
+ **Squad A:** Bij deze wrapup heb ik gekeken naar de status van de projecten van squad a. Ik zag bij iedere student goede progressie, maar heb  nog wel aan een aantal studenten verbeterpunten en feedback meegegeven voor zaken die nog beter gedaan konden worden. 
+</details>
+
+<details>
+ <summary>
+  Squad B
+ </summary>
+
+ <br>
+ 
+ **Squad B:** Squad B was vandaag niet aanwezig voor een wrapup.
+</details>
+
+<details>
+ <summary>
+  Squad C
+ </summary>
+
+ <br>
+ 
+ **Squad C:** Tijdens deze wrapup was ik het meest trots op deze squad. De projecten zagen er erg goed uit en de studenten konden duidelijk uitleggen wat ze hadden gedaan en op welke manier. De studenten van squad c konden gewoon erg goed vertellen welke keuzes zij hadden gemaakt en waarom.
+</details>
+
 ## Maandag Standup- 10 oktober 2022
 
 ## Woensdag Standup - 12 oktober 2022
