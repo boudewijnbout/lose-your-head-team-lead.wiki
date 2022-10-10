@@ -170,6 +170,36 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 ## Maandag Standup- 10 oktober 2022
 
+<details>
+<summary>
+ Squad A
+</summary>
+
+<br>
+
+**Squad A**: Tijdens mijn stand-up met squad a merkte ik dat er al een aantal studenten klaar waren met de opdracht voor de opdrachtgever. Ik heb deze studenten hier en daar mondeling nog wat feedback en tips gegeven en heb toen de standup afgesloten, omdat er verder gaan vragen of lastige dingen waren.
+</details>
+
+<details>
+<summary>
+ Squad B
+</summary>
+
+<br>
+
+**Squad B**: Tijdens mijn standup in squad b kwam ik erachter dat er een miscommunicatie was geweest tussen de opdrachtgever en een aantal studenten van de squad, maar ik hoorde dat de squad dit zonder mijn hulp al ging oplossen. Verder heb ik één student geholpen met een code vraag, omtrent clip-paths. Helaas kon ik de vraag niet helemaal oplossen, maar ik ben samen met de student een heel eind gekomen.
+</details>
+
+<details>
+<summary>
+ Squad C
+</summary>
+
+<br>
+
+**Squad C**: Tijdens mijn standup in squad c bleek al snel wat bij eerdere standups ook bleek: deze squad heeft alles onder controle. De squad is lekker bezig en is nog volop bezig aan de opdracht voor de opdrachtgever. Er waren voor mij geen vragen en de studenten van deze squad wilde graag weer verder bouwen.
+</details>
+
 ## Woensdag Standup - 12 oktober 2022
 
 ## Vrijdag Wrapup- 14 oktober 2022
