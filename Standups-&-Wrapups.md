@@ -202,4 +202,6 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 
 ## Woensdag Standup - 12 oktober 2022
 
+> Er was deze woensdag geen animo vanuit de studenten om een standup te houden. Ik heb zelf ook niet het initiatief genomen om de standup te houden, omdat ik nogal druk was met mijn eigen project van deze sprint.
+
 ## Vrijdag Wrapup- 14 oktober 2022
