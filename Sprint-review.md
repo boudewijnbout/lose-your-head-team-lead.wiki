@@ -1,1 +1,3 @@
-.
+## Wat heb ik deze sprint gedaan als team lead?
+
+Ik ben deze sprint team lead geweest van squad a, b en c voor de opdracht van de Vervoerregio Amsterdam. Mijn rol als team lead uitte zich voornamelijk in het houden van stand-ups en wrap-ups. Verder ben ik ook bezig geweest met het helpen de van studenten uit de verschillende squads. Ik was voornamelijk een aanspreekpunt waar de verschillende studenten uit de verschillende squads vragen aan konden stellen en eventueel ook mee konden sparren voor bijvoorbeeld code oplossingen en design reviews.
