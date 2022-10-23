@@ -205,3 +205,5 @@ Als tweedejaars student bij FDND begeleid ik dit jaar eerste jaar studenten bij 
 > Er was deze woensdag geen animo vanuit de studenten om een standup te houden. Ik heb zelf ook niet het initiatief genomen om de standup te houden, omdat ik nogal druk was met mijn eigen project van deze sprint.
 
 ## Vrijdag Wrapup- 14 oktober 2022
+
+Ik heb tijdens de wrapup mijzelf vooral gepositioneerd als zijnde een aanspreekpunt en gever van feedback. Er was voor mij deze vrijdag niet heel veel anders te doen. De studenten lieten zelf het door hun gemaakte project zien aan de opdrachtgever en ontvingen hier feedback op. Ik heb nog kortstondig feedback gegeven op een aantal studenten, maar de meeste studenten hadden geen (grote) aanpassingen meer gedaan sinds de laatste keer dat ik hun eindproduct had gezien.
